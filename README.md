@@ -140,7 +140,7 @@ After running `npm run seed`:
 
 ## 👤 Author
 
-**Kanishka**
+**Charitha**
 - GitHub: [@ChariV7](https://github.com/ChariV7)
 
 ---
